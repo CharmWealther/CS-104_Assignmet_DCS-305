@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="SRF.css" />
+  </head>
+  <body>
+    <h1>Student Registration Form</h1>
+    <form id="registrationForm" action="" method="POST">
+      <label for="name">Full Name:</label><br />
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your full name"
+        required
+      /><br /><br />
+
+      <label for="email">Email:</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required
+      /><br /><br />
+
+      <label for="password">Password:</label><br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter your password"
+        required
+      /><br /><br />
+
+      <!-- <label for="gender">Gender:</label><br />
+      <input type="radio" id="male" name="gender" value="male" required />
+      <label for="male">Male</label><br />
+      <input type="radio" id="female" name="gender" value="female" required />
+      <label for="female">Female</label><br /><br /> -->
+
+      <fieldset style="width: fit-content; background-color: white">
+        <legend>Gender:</legend>
+        <input type="radio" id="male" name="gender" value="male" required />
+        <label for="male">Male</label><br />
+        <input type="radio" id="female" name="gender" value="female" required />
+        <label for="female">Female</label><br />
+      </fieldset>
+      <br /><br />
+
+      <label for="dob">Date of Birth:</label><br />
+      <input type="date" id="dob" name="dob" required /><br /><br />
+
+      <label for="phone">Phone Number:</label><br />
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="Enter your phone number"
+        required
+      /><br /><br />
+
+      <label for="address">Address:</label><br />
+      <textarea
+        id="address"
+        name="address"
+        placeholder="Enter your address"
+        required
+      ></textarea
+      ><br /><br />
+
+      <!-- <img src="captcha.png" alt="Captcha Image" usemap="#image-map" />
+      <map name="image-map">
+        <area
+          target=""
+          alt="Captcha"
+          title="Captcha"
+          href=""
+          coords="34,44,270,350"
+          shape="rect"
+        />
+
+      <br /> -->
+
+      <label for="education">Education Level:</label><br />
+      <select id="education" name="education" required>
+        <option value="">Select your education level</option>
+        <option value="highschool">High School</option>
+        <option value="bachelor">Bachelor's Degree</option>
+        <option value="master">Master's Degree</option>
+        <option value="phd">PhD</option></select
+      ><br /><br />
+
+      <label for="courses">Courses Interested In:</label><br />
+      <select id="courses" name="courses" multiple required>
+        <option value="webdesign">Web Design</option>
+        <option value="programming">Programming</option>
+        <option value="datascience">Data Science</option>
+        <option value="ai">Artificial Intelligence</option></select
+      ><br /><br />
+
+      <input type="checkbox" id="terms" name="terms" required />
+      <label style="color: blue" for="terms"
+        >I agree to the terms and conditions</label
+      ><br /><br />
+
+      <div id="btnContainer">
+        <input type="submit" value="Register" />
+        <input type="submit" value="Reset" />
+      </div>
+    </form>
+  </body>
+</html>

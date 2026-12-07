@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - Create Account</title>
+    <style>
+      .required {
+        color: red;
+      }
+
+      .txt-country-code {
+        width: 100px;
+      }
+
+      .txt-city-code {
+        width: 80px;
+      }
+
+      .txt-phone-number {
+        width: 120px;
+      }
+
+      .btn {
+        padding: 8px 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Register - Create Account</h1>
+
+    <form>
+      <table>
+        <tr>
+          <td align="right"><span class="required">*</span>Your Name</td>
+          <td><input type="text" id="username" name="username" required /></td>
+        </tr>
+        <tr>
+          <td align="right"><span class="required">*</span>Email:</td>
+          <td><input type="email" id="email" required /></td>
+        </tr>
+        <tr>
+          <td align="right">
+            <table style="border-spacing: 0px">
+              <tr>
+                <td style="height: 20px"></td>
+              </tr>
+              <tr>
+                <td>Your Phone:</td>
+              </tr>
+            </table>
+          </td>
+          <td>
+            <table style="border-spacing: 0px">
+              <tr>
+                <td>Country Code</td>
+                <td>-</td>
+                <td>City Code</td>
+                <td>-</td>
+                <td>Phone Number</td>
+              </tr>
+              <tr>
+                <td>
+                  <input
+                    type="text"
+                    id="country_code"
+                    class="txt-country-code"
+                  />
+                </td>
+                <td>-</td>
+                <td>
+                  <input type="text" id="city_code" class="txt-city-code" />
+                </td>
+                <td>-</td>
+                <td>
+                  <input
+                    type="text"
+                    id="phone_number"
+                    class="txt-phone-number"
+                  />
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td align="right">Mobile Phone:</td>
+          <td><input type="text" id="mobile_phone" /></td>
+        </tr>
+        <tr>
+          <td align="right">
+            <span class="required">*</span>Your Postal<br />
+            Address:
+          </td>
+          <td>
+            <textarea
+              id="postal_address"
+              rows="5"
+              cols="50"
+              required
+            ></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td align="right"><span class="required">*</span>Country:</td>
+          <td>
+            <select id="country" required>
+              <option value="">-----Select Country-----</option>
+              <option value="USA">United States</option>
+              <option value="Canada">Canada</option>
+              <option value="UK">United Kingdom</option>
+              <option value="Australia">Australia</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td align="right"><span class="required">*</span>Password:</td>
+          <td>
+            <input type="password" id="password" required />
+          </td>
+        </tr>
+        <tr>
+          <td align="right">
+            <span class="required">*</span>Re - Enter <br />Password:
+          </td>
+          <td>
+            <input type="password" id="confirm_password" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td></td>
+          <td>
+            <strong>
+              <input type="checkbox" id="terms" />
+              <label for="terms"
+                >I agree to the
+                <a href="#" target="_blank">Terms of Use</a>.</label
+              >
+            </strong>
+          </td>
+        </tr>
+
+        <tr>
+          <td></td>
+          <td>
+            <input type="submit" value="Continue >>" class="btn" />
+            <input type="reset" value="Reset" class="btn" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
