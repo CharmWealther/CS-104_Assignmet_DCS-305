@@ -1,0 +1,30 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+  text-align: center;
+}
+
+h2 {
+  color: darkred;
+  text-align: center;
+}
+
+nav {
+  background-color: white;
+  padding-top: 15px;
+  padding-bottom: 5px;
+  text-align: center;
+  color: red;
+}
+
+.navSource {
+  color: darkorchid;
+}
+
+section {
+  padding: 25px 0;
+}

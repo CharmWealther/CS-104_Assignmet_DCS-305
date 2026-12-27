@@ -1,0 +1,33 @@
+body {
+  font-family: Verdana, sans-serif;
+  font-size: medium;
+  color: black;
+  background-color: yellow;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  font-size: xx-large;
+  color: #8c1515;
+}
+
+.income {
+  background-color: #0ff;
+}
+
+.expenses {
+  background-color: #f0f;
+}
+
+.profit {
+  background-color: #f00;
+}
